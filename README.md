@@ -1,5 +1,9 @@
 # Dusk Canyon GP — Sunset Desert Grand Prix
 
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/SARIP-afk/dusk-canyon-gp/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/SARIP-afk/dusk-canyon-gp/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
 A top-down circuit racer built for the Make.fun "Make the best racing game"
 bounty. Eight cars, three laps around a desert canyon circuit at sunset.
 You start last on the grid and fight your way to the front.
